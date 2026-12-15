@@ -63,6 +63,7 @@ currently being supported with security updates.
 | 1.0.x   | :white_check_mark: Identifying & counting prime numbers |
 | 1.0.x   | :white_check_mark: Magic square |
 | 1.0.x   | :white_check_mark: Tax calculator |
+| 1.0.x   | :white_check_mark: Triangle calculation |
 
 ## Reporting a Vulnerability
 
