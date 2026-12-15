@@ -82,5 +82,7 @@ Software applications that perform symbolic calculations are called [computer al
 * [Triangle calculation](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Triangle%20calculation)
 
 
+<br>
+
 # :speech_balloon: Applications
 The influence of algebra is wide-reaching, both within mathematics and in its applications to other fields. The algebraization of mathematics is the process of applying algebraic methods and principles to other branches of mathematics, such as geometry, topology, number theory, and calculus. It happens by employing symbols in the form of variables to express mathematical insights on a more general level, allowing mathematicians to develop formal models describing how objects interact and relate to each other.
