@@ -1,0 +1,1 @@
+Knot To Feet.Per.Sec=1.68781

@@ -1,0 +1,8 @@
+Degrees To Minutes=60
+Degrees To Seconds=3600
+Full Circle To Degrees=360
+Full Circle To Grad=400
+Full Circle To Radians=6.283185307179
+Radians To Degrees=57.2958
+Radians To Minutes=3437.75
+Radians To Seconds=206265

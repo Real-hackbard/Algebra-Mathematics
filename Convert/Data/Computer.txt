@@ -1,0 +1,8 @@
+Gigabytes To Bytes=1073741824
+Megabytes To Bytes=1048576
+Kilobytes To Bytes=1024
+Petabytes To Gigabytes=1048576
+Petabytes To Terabytes=1024
+Terabytes To Bytes=1099511627776
+Terabytes To Gigabytes=1024
+Terabytes To Megabytes=1048576
