@@ -57,6 +57,7 @@ currently being supported with security updates.
 | 1.0.x   | :white_check_mark: Arithmetic with fractions |
 | 1.0.x   | :white_check_mark: Array sorting |
 | 1.0.x   | :white_check_mark: Convert |
+| 1.0.x   | :white_check_mark: Count characters |
 
 ## Reporting a Vulnerability
 
