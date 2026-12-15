@@ -77,5 +77,6 @@ Software applications that perform symbolic calculations are called [computer al
 * [Fractions](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Fractions)
 * [Identifying & counting prime numbers](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Identifying%20%26%20counting%20prime%20numbers)
 * [Magic square](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Magic%20square)
+* [Round decimal numbers](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Round%20decimal%20numbers)
 
 
