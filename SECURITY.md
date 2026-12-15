@@ -55,6 +55,7 @@ currently being supported with security updates.
 | 1.0.x   | :white_check_mark: Circle Calculations |
 | 1.0.x   | :white_check_mark: Angle calculation |
 | 1.0.x   | :white_check_mark: Arithmetic with fractions |
+| 1.0.x   | :white_check_mark: Array sorting |
 
 ## Reporting a Vulnerability
 
