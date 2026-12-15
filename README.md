@@ -71,5 +71,6 @@ Software applications that perform symbolic calculations are called [computer al
 * [Arithmetic with fractions](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Arithmetic%20with%20fractions)
 * [Array sorting](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Array%20sorting)
 * [Compare and Sort Array](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Compare%20and%20Sort%20Array)
+* [Convert](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Convert)
 
 
