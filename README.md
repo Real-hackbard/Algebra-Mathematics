@@ -69,5 +69,6 @@ Software applications that perform symbolic calculations are called [computer al
 * [Circle Calculations](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Circle%20Calculations)
 * [Angle calculation](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Angle%20calculation)
 * [Arithmetic with fractions](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Arithmetic%20with%20fractions)
+* [Array sorting](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Array%20sorting)
 
 
