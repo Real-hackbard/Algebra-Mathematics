@@ -73,5 +73,6 @@ Software applications that perform symbolic calculations are called [computer al
 * [Compare and Sort Array](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Compare%20and%20Sort%20Array)
 * [Convert](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Convert)
 * [Count characters](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Count%20characters)
+* [Digit sum](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Digit%20sum)
 
 
