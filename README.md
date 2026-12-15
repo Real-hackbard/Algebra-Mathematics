@@ -68,5 +68,6 @@ Software applications that perform symbolic calculations are called [computer al
 * [Magical Quader](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Magical%20Quader)
 * [Circle Calculations](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Circle%20Calculations)
 * [Angle calculation](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Angle%20calculation)
+* [Arithmetic with fractions](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Arithmetic%20with%20fractions)
 
 
