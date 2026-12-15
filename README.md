@@ -10,7 +10,7 @@
 
 </br>
 
-![Algebra](https://github.com/user-attachments/assets/5f3220e7-9235-4cb9-aefc-f1b7a37a0b56)
+
 
 </br>
 
