@@ -58,6 +58,7 @@ currently being supported with security updates.
 | 1.0.x   | :white_check_mark: Array sorting |
 | 1.0.x   | :white_check_mark: Convert |
 | 1.0.x   | :white_check_mark: Count characters |
+| 1.0.x   | :white_check_mark: Digit sum |
 
 ## Reporting a Vulnerability
 
