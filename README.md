@@ -79,5 +79,6 @@ Software applications that perform symbolic calculations are called [computer al
 * [Magic square](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Magic%20square)
 * [Round decimal numbers](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Round%20decimal%20numbers)
 * [Tax calculator](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Tax%20calculator)
+* [Triangle calculation](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Triangle%20calculation)
 
 
