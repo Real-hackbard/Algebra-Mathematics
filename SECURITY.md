@@ -59,6 +59,7 @@ currently being supported with security updates.
 | 1.0.x   | :white_check_mark: Convert |
 | 1.0.x   | :white_check_mark: Count characters |
 | 1.0.x   | :white_check_mark: Digit sum |
+| 1.0.x   | :white_check_mark: Fractions |
 
 ## Reporting a Vulnerability
 
