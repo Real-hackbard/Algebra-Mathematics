@@ -74,5 +74,6 @@ Software applications that perform symbolic calculations are called [computer al
 * [Convert](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Convert)
 * [Count characters](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Count%20characters)
 * [Digit sum](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Digit%20sum)
+* [Fractions](https://github.com/Real-hackbard/Algebra-Mathematics/tree/main/Fractions)
 
 
