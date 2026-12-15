@@ -60,6 +60,7 @@ currently being supported with security updates.
 | 1.0.x   | :white_check_mark: Count characters |
 | 1.0.x   | :white_check_mark: Digit sum |
 | 1.0.x   | :white_check_mark: Fractions |
+| 1.0.x   | :white_check_mark: Identifying & counting prime numbers |
 
 ## Reporting a Vulnerability
 
