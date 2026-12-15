@@ -18,7 +18,7 @@ In mathematics and [computer science](https://en.wikipedia.org/wiki/Computer_sci
 
 </br>
 
-<img src="https://github.com/user-attachments/assets/fd931299-6c28-4a93-9d6b-46f2e13b06b2" />
+
 
 </br></br>
 
